@@ -1,8 +1,8 @@
 Welcome to the bazaaar.io wiki!
 
 ## production
-https://bazaaar.io/
-(https://release-dot-bold-vial-233010.appspot.com/)
+https://bazaaar.io/  
+(https://release-dot-bold-vial-233010.appspot.com/)  
 mainnet
 
 ## staging
