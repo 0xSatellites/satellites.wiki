@@ -1,4 +1,4 @@
-# productionへのdeploy手順
+# productionへのdeploy手順（Aseet追加時）
 - masterへPush (Cloud Build)
 - メンテナンスモードへ変更する
 - productionのtwitterAPIキーをdevのtwitterAPIキーへ環境変数を切り替える
@@ -7,6 +7,12 @@
 - メンテナンスモードを終了させる
 - ローンチ
 
+# productionへのdeploy手順（機能追加時）
+- masterへPush (Cloud Build)
+- メンテナンスモードへ変更する
+- 試験
+- メンテナンスモードを終了させる
+- ローンチ
 
 # 異常時のオペレーション　　
 - 異常を発見したらスラックbazaaarチャンネルで @channel つけて投稿する　　
