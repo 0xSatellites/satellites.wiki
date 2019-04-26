@@ -4,7 +4,7 @@ This page is for maintaining CF error log so that all members can be familiar wi
 
 ## Tamplate
 **Error:**
-This is error contents.
+`This is error contents.`
 **Frequency:**
 about 1/day.
 **Level:**
@@ -18,7 +18,7 @@ Describe when it happens.
 
 ## Error Log
 **Error:**
-> Warning, estimating Firebase Config based on GCLOUD_PROJECT. Initializing firebase-admin may fail.
+`Warning, estimating Firebase Config based on GCLOUD_PROJECT. Initializing firebase-admin may fail.`
 **Frequency:**
 When CF is deployed.
 **Level:**
