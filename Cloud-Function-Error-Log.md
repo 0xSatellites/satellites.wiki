@@ -28,13 +28,107 @@ Describe when it happens.
 all
 
 **Frequency:**
-When CF is deployed.
+Often
 
 **Level:**
 1
 
 **Cause:**
-Unknown, it happens when CF is deployed.
+Unknown, it happens when CF is initialized.
 
 
 `Error: cannot communicate with function. Function invocation was interrupted.`
+**target**
+orderPeriodicUpdatePubSub
+
+**Frequency:**
+1-5/day.
+
+**Level:**
+1
+
+**Cause:**
+Unknown.
+
+`Error: 14 UNAVAILABLE: TCP Read failed`
+**target**
+orderPeriodicUpdatePubSub
+
+**Frequency:**
+1-5/day.
+
+**Level:**
+1
+
+**Cause:**
+Unknown.
+
+`Unhandled error { Error: Request failed with status code 503 at createError `
+**target**
+metadata
+
+**Frequency:**
+When MCH is under maintenance.
+
+**Level:**
+1
+
+**Cause:**
+When MCH is under maintenance, http request fails.
+
+
+
+`Request has invalid method. GET`
+`Invalid request IncomingMessage`
+**target**
+metadata
+
+**Frequency:**
+1-5/day
+
+**Level:**
+1
+
+**Cause:**
+Unknown.
+
+
+`INVALID_ARGUMENT`
+**target**
+api
+
+**Frequency:**
+1-5/day
+
+**Level:**
+1
+
+**Cause:**
+Unknown.
+
+`Error: function execution attempt timed out. Function invocation was interrupted.`
+**target**
+orderPeriodicUpdatePubSub
+
+**Frequency:**
+1-5/day.
+
+**Level:**
+1
+
+**Cause:**
+Unknown.
+
+
+`Error: 14 UNAVAILABLE: TCP Read failed at Object.exports.createStatusError`
+**target**
+orderPeriodicUpdatePubSub
+
+**Frequency:**
+1-5/day.
+
+**Level:**
+1
+
+**Cause:**
+Unknown.
