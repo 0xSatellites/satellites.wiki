@@ -17,4 +17,5 @@ Level:
 5. Must inform all member, stop system system, do maintenance immediately.
 
 
-Warning, estimating Firebase Config based on GCLOUD_PROJECT. Initializing firebase-admin may fail
+
+**Warning, estimating Firebase Config based on GCLOUD_PROJECT. Initializing firebase-admin may fail**
