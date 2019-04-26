@@ -3,7 +3,6 @@
 This page is for maintaining CF error log so that all members can be familiar with the known error.
 
 ## Tamplate
-**Error:**
 `This is error contents.`
 
 **Frequency:**
@@ -20,7 +19,6 @@ about 1/day.
 Describe when it happens.
 
 ## Error Log
-**Error:**
 `Warning, estimating Firebase Config based on GCLOUD_PROJECT. Initializing firebase-admin may fail.`
 
 **Frequency:**
