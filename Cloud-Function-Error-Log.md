@@ -5,6 +5,9 @@ This page is for maintaining CF error log so that all members can be familiar wi
 ## Tamplate
 `This is error contents.`
 
+**Target**
+CF name
+
 **Frequency:**
 about 1/day.
 
@@ -19,7 +22,10 @@ about 1/day.
 Describe when it happens.
 
 ## Error Log
-`Warning, estimating Firebase Config based on GCLOUD_PROJECT. Initializing firebase-admin may fail.`
+`Error: Warning, estimating Firebase Config based on GCLOUD_PROJECT. Initializing firebase-admin may fail.`
+
+**target**
+all
 
 **Frequency:**
 When CF is deployed.
@@ -29,3 +35,6 @@ When CF is deployed.
 
 **Cause:**
 Unknown, it happens when CF is deployed.
+
+
+`Error: cannot communicate with function. Function invocation was interrupted.`
