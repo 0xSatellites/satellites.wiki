@@ -3,6 +3,9 @@
 This page is for maintaining CF error log so that all members can be familiar with the known error.
 
 ## Tamplate
+
+***
+
 Error:
 This is error contents.
 
@@ -16,6 +19,17 @@ Level:
 4. Must inform all member, not stop system, and do maintenance immediately.
 5. Must inform all member, stop system system, do maintenance immediately.
 
+Cause:
+Unknown, it happens when CF is deployed.
 
 
-> Warning, estimating Firebase Config based on GCLOUD_PROJECT. Initializing firebase-admin may fail
+
+Error:
+> Warning, estimating Firebase Config based on GCLOUD_PROJECT. Initializing firebase-admin may fail.
+
+Frequency:
+When CF is deployed.
+
+Level:
+1
+
