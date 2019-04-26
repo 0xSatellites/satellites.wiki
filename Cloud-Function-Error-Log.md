@@ -18,4 +18,4 @@ Level:
 
 
 
-**Warning, estimating Firebase Config based on GCLOUD_PROJECT. Initializing firebase-admin may fail**
+`Warning, estimating Firebase Config based on GCLOUD_PROJECT. Initializing firebase-admin may fail`
