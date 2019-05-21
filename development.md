@@ -24,6 +24,10 @@ ex)
 - cloud Functionsの環境変数
 - firestore.indexes.jsonの更新
 
+# Branch作成ルール
+ - maki_#111 (name_issue)
+ - issue番号がない場合はわかるように明記
+
 # 異常時のオペレーション　　
 - 異常を発見したらスラックbazaaarチャンネルで @channel つけて投稿する　　
 - 対応方針を決める(真木、田中、山本　連絡が取れない場合は各人が判断し、スラックに決定事項を報告する)　　
