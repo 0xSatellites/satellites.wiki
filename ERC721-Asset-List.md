@@ -4,7 +4,7 @@ CryptoKitties (CK) 0x06012c8cf97bead5deae237070f9587f8e7a266d
 Crypt-Oink (CTN) 0x1a94fce7ef36bc90959e206ba569a12afbc91ca1
 
 
-```list.json
+```list.ts
 {
       'contract': '0x06012c8cf97bead5deae237070f9587f8e7a266d',  
       'symbol': 'CK',  
