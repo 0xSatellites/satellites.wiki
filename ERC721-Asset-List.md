@@ -21,6 +21,16 @@
       name: 'MyCryptoHeroes:Extensions'
     },
     {
+      contract: '0x617913Dd43dbDf4236B85Ec7BdF9aDFD7E35b340',
+      symbol: 'MCHL',
+      name: 'MyCryptoHeroes:Land'
+    },
+    {
+       contract: '0xf87e31492faf9a91b02ee0deaad50d51d56d5d4d',
+       symbol: 'LAND',
+       name: 'Decentraland LAND'
+     }
+    {
       contract: '0xfac7bea255a6990f749363002136af6556b31e04',
       symbol: 'ENS',
       name: 'Ether Name Service'
@@ -31,11 +41,6 @@
       name: 'Cryptovoxels Parcel'
     },
     {
-      contract: '0xff9208a8384934ba94f2a27996620fc5f14d916a',
-      symbol: 'MRM',
-      name: 'Master Rights for Music'
-    }
-    {
        contract: '0x8c9b261faef3b3c2e64ab5e58e04615f8c788099',
        symbol: 'MLBCB',
        name: 'MLB Champions'
@@ -44,5 +49,6 @@
        contract: '0x67cbbb366a51fff9ad869d027e496ba49f5f6d55',
        symbol: 'CSPL',
        name: 'CryptoSpells'
-     }
+     },
+
 ```
