@@ -1,4 +1,5 @@
-
+Satellites can handle the assets of proper ERC721 implementation.
+(For example, CryptoKitty is not a proper implementation and is not supported in Satellites.)
 
 mainnet
 
