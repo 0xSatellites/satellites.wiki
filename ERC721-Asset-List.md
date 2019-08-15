@@ -49,6 +49,9 @@ mainnet
 ```
 
 rinkeby
+
+You can mint sample assets using mintBadge of function free [here](https://rinkeby.etherscan.io/dapp/0x84f6261350151dc9cbf5b33c5354fe9a82166e26#writeContract).
+
 ```list.ts
  {
     {
@@ -58,4 +61,4 @@ rinkeby
     },
  }
 ```
-You can mint sample assets using mintBadge of function free [here](https://rinkeby.etherscan.io/dapp/0x84f6261350151dc9cbf5b33c5354fe9a82166e26#writeContract).
+
