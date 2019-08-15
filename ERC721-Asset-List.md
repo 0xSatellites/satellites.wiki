@@ -1,5 +1,6 @@
 
 
+mainnet
 
 ```list.ts
  {
@@ -22,7 +23,7 @@
        contract: '0xf87e31492faf9a91b02ee0deaad50d51d56d5d4d',
        symbol: 'LAND',
        name: 'Decentraland LAND'
-     }
+     },
     {
       contract: '0xfac7bea255a6990f749363002136af6556b31e04',
       symbol: 'ENS',
@@ -43,5 +44,18 @@
        symbol: 'CSPL',
        name: 'CryptoSpells'
      },
+}
 
 ```
+
+rinkeby
+```list.ts
+ {
+    {
+      contract: '0x84f6261350151dc9cbf5b33c5354fe9a82166e26',
+      symbol: 'BBB',
+      name: 'BlockBaseBadge'
+    },
+ }
+```
+You can mint sample assets using mintBadge of function free [here](https://rinkeby.etherscan.io/dapp/0x84f6261350151dc9cbf5b33c5354fe9a82166e26#writeContract).
