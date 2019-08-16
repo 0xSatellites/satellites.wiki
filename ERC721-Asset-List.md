@@ -26,6 +26,11 @@ mainnet
        name: 'Decentraland LAND'
      },
     {
+      contract: '0xf5b0a3efb8e8e4c201e2a935f110eaaf3ffecb8d',
+      symbol: 'AXIE',
+      name: 'AXIE'
+    },
+    {
       contract: '0xfac7bea255a6990f749363002136af6556b31e04',
       symbol: 'ENS',
       name: 'Ether Name Service'
@@ -62,4 +67,3 @@ You can mint sample assets using mintBadge of function free [here](https://rinke
     },
  }
 ```
-
