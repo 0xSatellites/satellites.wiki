@@ -1,3 +1,4 @@
+# Asset List
 Satellites can handle the assets of proper ERC721 implementation.  
 (For example, CryptoKitty is not a proper implementation and is not supported in Satellites.)
 
@@ -64,6 +65,22 @@ You can mint sample assets using mintBadge of function free [here](https://rinke
       contract: '0x84f6261350151dc9cbf5b33c5354fe9a82166e26',
       symbol: 'BBB',
       name: 'BlockBaseBadge'
+    },
+ }
+```
+
+# Royalty
+If you want to pay a part of the commission to the administration or developer, please use the following address.
+If you want to add a royalty list, please contact us via [Discord](https://discordapp.com/invite/tdTegPC).
+```royalty.ts
+ {
+    {
+      contract: '0x764Fe0b6dF8575b30bCfd0c9Bb2A7ADb390b5359',
+      name: 'Satellites'
+    },
+    {
+      contract: '0x070c22f0887bd1836A1E7C9ae0cd88108e0ECB19',
+      name: 'MyCryptoHeroes'
     },
  }
 ```
