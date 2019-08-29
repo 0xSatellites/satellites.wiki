@@ -51,6 +51,11 @@ mainnet
        symbol: 'CSPL',
        name: 'CryptoSpells'
      },
+　　　{
+       contract: '0x4d3814D4DA8083b41861dEC2F45B4840e8b72d68',
+       symbol: 'CSCNFT',
+       name: 'CSCNFTFactory'
+     },
 }
 
 ```
