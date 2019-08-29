@@ -56,6 +56,11 @@ mainnet
        symbol: 'CSCNFT',
        name: 'CSCNFTFactory'
      },
+     {
+       contract: '0x677d8fe828fd7143ff3cee5883b7fc81e7c2de60',
+       symbol: 'BAE',
+       name: 'BlockchainArtExchange'
+     },
 }
 
 ```
